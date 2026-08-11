@@ -1,0 +1,9 @@
+clk
+reset
+start
+data_in
+cs
+sclk
+mosi
+busy
+done
